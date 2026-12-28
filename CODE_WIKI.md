@@ -38,7 +38,7 @@ claude-notes/
 │   ├── react-guide.md                 # React 指南
 │   ├── vue2-guide.md                  # Vue 2 指南
 │   ├── vue3-guide.md                  # Vue 3 指南
-│   ├── java-guide.md                  # Java 全家桶指南
+│   ├── Java前端转后端实战讲义/         # 前端视角 Java 后端入门与日常开发实战讲义
 │   ├── design-guide.md                # 设计指南
 │   └── 中级会计讲义/                  # 中级会计备考资料
 │       ├── 00_中级会计备考指南.md
@@ -105,7 +105,7 @@ git pull/merge    → post-merge Hook (异步总结引入的改动)
 | React 指南 | [react-guide.md](file:///Users/wangx/学习/github/claude-notes/ai讲义/react-guide.md) | React 框架开发指南 |
 | Vue2 指南 | [vue2-guide.md](file:///Users/wangx/学习/github/claude-notes/ai讲义/vue2-guide.md) | Vue 2 框架开发指南 |
 | Vue3 指南 | [vue3-guide.md](file:///Users/wangx/学习/github/claude-notes/ai讲义/vue3-guide.md) | Vue 3 框架开发指南 |
-| Java 全家桶指南 | [java-guide.md](file:///Users/wangx/学习/github/claude-notes/ai讲义/java-guide.md) | Java 后端全家桶——从语言基础到微服务部署 |
+| Java 前端转后端实战讲义 | [Java前端转后端实战讲义/](./ai讲义/Java前端转后端实战讲义/README.md) | 前端视角 Java 后端全套实战——本地环境启动、核心语法与集合、Spring 核心机制、MyBatis/XML 持久层、高频生态与完整接口实战 |
 | 设计指南 | [design-guide.md](file:///Users/wangx/学习/github/claude-notes/ai讲义/design-guide.md) | 设计基础、UI 设计、交互设计、设计流程、设计系统、工具推荐等 |
 | 中级会计讲义 | [中级会计讲义/](file:///Users/wangx/学习/github/claude-notes/ai讲义/中级会计讲义/) | 中级会计备考资料（备考指南、会计实务、财务管理、经济法等） |
 
